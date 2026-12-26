@@ -16,7 +16,7 @@ A singing trainer that runs in the browser and installs like a desktop app. No s
 
 1. Sign in at github.com and create a new **public** repository, for example `better-singing`.
 2. On the empty repository page choose **uploading an existing file**.
-3. Unzip the download, open the `better-singing` folder and drag **everything inside it** onto the page (`index.html` must be at the top level). Choose **Commit changes**.
+3. Unzip the download, open the folder, press Ctrl+A (Mac: Cmd+A) and drag **all files** onto the page. There are no subfolders. Choose **Commit changes**.
 4. Open **Settings**, then **Pages**. Under **Build and deployment** pick **Deploy from a branch**, branch **main**, folder **/ (root)**, and save.
 5. After a minute or two the app is live at `https://YOUR-NAME.github.io/better-singing/`. Share that address.
 
@@ -38,11 +38,11 @@ A singing trainer that runs in the browser and installs like a desktop app. No s
 
 ## Add a song
 
-Add an entry to `js/songs.js`. Each note is `note/beats/syllable`, for example `C4/1/Twin- C4/1/kle,`. The chords must last as many beats as the melody; `npm test` checks that. Only publish songs that are in the public domain or that you have a licence for. Put German titles, tips or lyrics in the `GERMAN` list in the same file.
+Add an entry to `songs.js`. Each note is `note/beats/syllable`, for example `C4/1/Twin- C4/1/kle,`. The chords must last as many beats as the melody. Only publish songs that are in the public domain or that you have a licence for. Put German titles, tips or lyrics in the `GERMAN` list in the same file.
 
 ## Change a text
 
-English texts are in `js/app.js` and `js/course.js`. Their German versions are in `js/i18n.js`, listed by the English text. `npm test` reports any text without a German version.
+English texts are in `app.js` and `course.js`. Their German versions are in `i18n.js`, listed by the English text.
 
 ## Run it locally
 
@@ -54,4 +54,4 @@ Then open `http://localhost:8080`. The microphone does not work when you double-
 
 ## Credits
 
-Fonts: Bricolage Grotesque and Figtree, SIL Open Font License (see `fonts/`). All included songs are traditional or in the public domain.
+Fonts: Bricolage Grotesque and Figtree, SIL Open Font License (see the license files). All included songs are traditional or in the public domain.

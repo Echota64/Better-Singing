@@ -16,7 +16,7 @@ Ein Gesangstrainer, der im Browser läuft und sich wie ein Programm auf dem Desk
 
 1. Auf github.com anmelden und ein neues **öffentliches** Repository anlegen, zum Beispiel `better-singing`.
 2. Auf der leeren Repository-Seite **uploading an existing file** wählen.
-3. Den Download entpacken, den Ordner `better-singing` öffnen und **alles darin** auf die Seite ziehen (`index.html` muss ganz oben liegen). Dann **Commit changes**.
+3. Den Download entpacken, den Ordner öffnen, Strg+A drücken (Mac: Cmd+A) und **alle Dateien** auf die Seite ziehen. Unterordner gibt es nicht. Dann **Commit changes**.
 4. **Settings** und dann **Pages** öffnen. Unter **Build and deployment** auswählen: **Deploy from a branch**, Branch **main**, Ordner **/ (root)**, und speichern.
 5. Nach ein bis zwei Minuten läuft die App unter `https://DEIN-NAME.github.io/better-singing/`. Diese Adresse kannst du weitergeben.
 
